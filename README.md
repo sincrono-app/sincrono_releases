@@ -11,8 +11,8 @@ system. Each release lists the files' SHA-256 checksums in `SHA256SUMS`.
 
 | System | File | How to run it |
 | --- | --- | --- |
-| Linux | `Sincrono-<version>-x86_64.AppImage` | `chmod +x Sincrono-*.AppImage`, then run it. Or unpack the `.tar.gz` and run `sincrono` inside it. Needs a system keyring (GNOME Keyring or KWallet). |
-| Windows | `Sincrono-<version>-setup.exe` | Run the installer. It isn't signed yet, so Windows SmartScreen warns on first run: choose **More info → Run anyway**. |
+| Linux | `Sincrono-<version>-x86_64.AppImage` | `chmod +x Sincrono-*.AppImage`, then run it. Or unpack `sincrono-<version>-linux-x64.tar.gz` and run `sincrono` inside it. Needs a system keyring (GNOME Keyring or KWallet). |
+| Windows | `Sincrono-<version>-windows-x64-setup.exe` | Run the installer. It isn't signed yet, so Windows SmartScreen warns on first run: choose **More info → Run anyway**. |
 | macOS | `Sincrono-<version>.dmg` | Not published yet. |
 
 ## Signing up
